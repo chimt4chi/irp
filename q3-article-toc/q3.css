@@ -1,0 +1,94 @@
+/* Global Reset + Box-Sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #fafafa;
+  line-height: 1.6;
+  color: #222;
+  padding: 1rem;
+}
+
+/* Layout */
+.layout {
+  display: grid;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Desktop: 2-column layout */
+@media (min-width: 800px) {
+  .layout {
+    grid-template-columns: 250px 1fr;
+  }
+}
+
+/* TOC styles */
+.toc {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.toc-title {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.toc ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.toc a {
+  text-decoration: none;
+  color: #3366cc;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+.toc a:focus {
+  outline: 2px solid #3366cc;
+  outline-offset: 3px;
+}
+
+/* Article */
+.content {
+  padding: 1rem;
+  background: #fff;
+  border-radius: 0.5rem;
+  border: 1px solid #ddd;
+}
+
+.content img {
+  width: 100%;
+  border-radius: 0.5rem;
+  display: block;
+  margin: 1rem 0;
+}
+
+/* Focus target for skip navigation */
+[id]:focus {
+  outline: 3px solid #ff9900;
+  outline-offset: 4px;
+}
+
+/* Responsive */
+@media (max-width: 799px) {
+  .toc {
+    position: static;
+  }
+}

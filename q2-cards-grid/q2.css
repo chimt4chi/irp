@@ -1,0 +1,72 @@
+/* Global Reset + Box Sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #f8f8f8;
+  line-height: 1.6;
+  padding: 1rem;
+}
+
+/* Grid Layout */
+.product-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Featured card spans full width on larger screens */
+@media (min-width: 800px) {
+  .featured {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 0.6rem;
+  padding: 1rem;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.card figure {
+  margin: 0 0 0.75rem 0;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 0.5rem;
+  display: block;
+}
+
+.card h2 {
+  margin: 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+.card p {
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.4rem;
+  border: 1px solid #444;
+  text-decoration: none;
+  color: #222;
+}
